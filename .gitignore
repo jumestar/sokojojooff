@@ -1,0 +1,14 @@
+# Fichiers générés par la compilation
+build/
+*.exe
+*.dll
+*.o
+*.obj
+
+# Archives
+*.rar
+*.zip
+
+# Réglages propres à chaque machine
+.vscode/
+.vs/
