@@ -2,8 +2,6 @@
 
 Un Sokoban en C++17 avec SFML : poussez toutes les caisses sur les objectifs, ou laissez l'IA résoudre le niveau à votre place.
 
-![L'IA en train de résoudre le niveau 4](docs/niveau4.png)
-
 ## Fonctionnalités
 
 - 8 niveaux, décrits dans de simples fichiers JSON
